@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suscripción Diario Online</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Diario Online</h1>
+  </header>
+
+  <main>
+    <h2 id="form-title">HOLA</h2>
+    <form id="subscription-form">
+      <div class="form-grid">
+        <div class="column">
+          <label>Nombre completo</label>
+          <input type="text" id="nombre">
+          <small class="error" id="error-nombre"></small>
+
+          <label>Email</label>
+          <input type="email" id="email">
+          <small class="error" id="error-email"></small>
+
+          <label>Contraseña</label>
+          <input type="password" id="password">
+          <small class="error" id="error-password"></small>
+
+          <label>Repetir contraseña</label>
+          <input type="password" id="password2">
+          <small class="error" id="error-password2"></small>
+
+          <label>Edad</label>
+          <input type="number" id="edad">
+          <small class="error" id="error-edad"></small>
+        </div>
+
+        <div class="column">
+          <label>Teléfono</label>
+          <input type="text" id="telefono">
+          <small class="error" id="error-telefono"></small>
+
+          <label>Dirección</label>
+          <input type="text" id="direccion">
+          <small class="error" id="error-direccion"></small>
+
+          <label>Ciudad</label>
+          <input type="text" id="ciudad">
+          <small class="error" id="error-ciudad"></small>
+
+          <label>Código Postal</label>
+          <input type="text" id="cp">
+          <small class="error" id="error-cp"></small>
+
+          <label>DNI</label>
+          <input type="text" id="dni">
+          <small class="error" id="error-dni"></small>
+        </div>
+      </div>
+      <button type="submit">Enviar</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© Diario Online 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
